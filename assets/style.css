@@ -152,3 +152,9 @@ figcaption { color: var(--muted); font-size: 15px; margin-top: 10px; }
   .nav { display: none; }
   section { padding: 56px 0; }
 }
+
+/* Index: riga "altre app" e pulsanti contatti */
+.more-soon { margin: 20px 0 0; color: var(--muted); font-size: 15px; }
+.apps.single { grid-template-columns: minmax(300px, 560px); }
+.cta-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.cta-actions .btn-ghost { margin-left: 0; }
