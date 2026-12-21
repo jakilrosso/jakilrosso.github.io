@@ -26,7 +26,7 @@
     <div class="crumbs"><a href="./">Le app</a> / Prenotazioni Laboratori</div>
     <h1>Prenotazioni Laboratori</h1>
     <p>Prenotare laboratori e box Chromebook in pochi clic, dal sito o con una email. Ogni docente vede subito cosa è libero e riceve la conferma con l'invito per il calendario.</p>
-    <a class="btn btn-primary" href="#adottare">Adottala nella tua scuola</a>
+    <a class="btn btn-primary" href="#adottare">Scarica e installa</a>
     <a class="btn btn-ghost" href="#schermate">Guarda le schermate</a>
   </div>
 </div>
@@ -92,10 +92,11 @@ Attività: Verifica di informatica</pre>
 <section id="guide">
   <div class="wrap">
     <h2>Le guide</h2>
-    <p class="section-intro">Guide passo passo in PDF, da stampare o condividere con i colleghi.</p>
-    <div class="features">
-      <a class="feature" href="guide/guida-docenti.pdf" style="text-decoration:none"><div class="ico">PDF</div><h3>Guida per i docenti</h3><p>Primo accesso, prenotare e annullare dal sito o via email, box condivisi, messaggi di errore.</p></a>
+    <p class="section-intro">Guide passo passo in PDF, da stampare o condividere con i colleghi. Sono incluse anche nel pacchetto.</p>
+    <div class="features two-col">
+      <a class="feature" href="guide/guida-installazione-windows.pdf" style="text-decoration:none"><div class="ico">PDF</div><h3>Installazione su Windows</h3><p>Preparare il PC server, installare Docker Desktop, lanciare l'installazione e configurare la posta.</p></a>
       <a class="feature" href="guide/guida-amministratore.pdf" style="text-decoration:none"><div class="ico">PDF</div><h3>Guida per l'amministratore</h3><p>Docenti e accessi, laboratori e box, griglia oraria, email, statistiche e backup.</p></a>
+      <a class="feature" href="guide/guida-docenti.pdf" style="text-decoration:none"><div class="ico">PDF</div><h3>Guida per i docenti</h3><p>Primo accesso, prenotare e annullare dal sito o via email, box condivisi, messaggi di errore.</p></a>
       <a class="feature" href="guide/guida-referente-invalsi.pdf" style="text-decoration:none"><div class="ico">PDF</div><h3>Guida per il referente INVALSI</h3><p>Periodi, classi e postazioni, proposta automatica del calendario, avvisi.</p></a>
     </div>
   </div>
@@ -104,27 +105,31 @@ Attività: Verifica di informatica</pre>
 <section id="adottare">
   <div class="wrap">
     <h2>Come adottarla nella tua scuola</h2>
-    <p class="section-intro">Oggi l'app funziona su un server dell'istituto. Non tutte le scuole ne hanno uno, quindi il modo di installarla verrà adattato alla scuola che la adotta: scrivimi e troviamo insieme la soluzione più semplice.</p>
-    <h3>Cosa serve a ogni scuola</h3>
+    <p class="section-intro">L'app gira su un PC della scuola che fa da server: i docenti la usano dal browser di qualsiasi computer o Chromebook della rete. Il database è già incluso.</p>
+    <h3>Cosa serve</h3>
     <ul class="reqs">
-      <li>Un elenco dei docenti con la loro email di scuola</li>
-      <li>L'elenco dei laboratori e dei box Chromebook da prenotare</li>
-      <li>Una casella email per conferme e prenotazioni via posta</li>
-      <li>L'orario delle classi, solo per il calendario INVALSI</li>
+      <li>Un PC sempre acceso, collegato alla rete della scuola con un indirizzo IP fisso</li>
+      <li>Windows 10 o 11 con WSL2 e Docker Desktop, oppure Linux con Docker e Docker Compose (da installare a parte)</li>
+      <li>Una casella email della scuola per conferme e prenotazioni via posta (Google Workspace è già preimpostato)</li>
+      <li>L'elenco dei docenti con la loro email e dei laboratori e box da prenotare</li>
     </ul>
     <h3 style="margin-top:36px">I passi</h3>
     <ol class="steps">
-      <li><b>Contattami</b><span>Mi racconti com'è organizzata la tua scuola e quali strumenti avete già.</span></li>
-      <li><b>Scegliamo dove farla funzionare</b><span>Valutiamo insieme la soluzione adatta alla vostra infrastruttura.</span></li>
-      <li><b>Prepara il calendario</b><span>Inserisci laboratori, box, griglia oraria e anno scolastico dal pannello di amministrazione.</span></li>
+      <li><b>Scarica il pacchetto</b><span>Decomprimilo in una cartella del PC server.</span></li>
+      <li><b>Lancia l'installazione</b><span>Su Windows esegui <code>installa.cmd</code> come amministratore, su Linux <code>sh installa.sh</code>. Lo script chiede il nome della scuola e il logo (uno dei tre proposti o quello della scuola) e genera da solo le password.</span></li>
+      <li><b>Configura la posta</b><span>Dal pannello di amministrazione, in Impostazioni email, con la compilazione rapida per Google Workspace. Poi prova l'invio.</span></li>
+      <li><b>Prepara il calendario</b><span>Griglia oraria, anno scolastico, laboratori e box.</span></li>
       <li><b>Attiva i docenti</b><span>Importali da Excel: ognuno riceve un link per scegliere la propria password.</span></li>
     </ol>
     <div class="cta" style="margin-top:48px">
       <div>
-        <h2>Vuoi provarla?</h2>
-        <p>Scrivimi per ricevere i file e capire insieme come farla funzionare nella tua scuola.</p>
+        <h2>Scarica Prenotazioni Laboratori</h2>
+        <p>Pacchetto completo con script di installazione e guide (zip, 3,4 MB). Gratuito, licenza CC BY-NC-ND 4.0. Per dubbi o segnalazioni scrivimi su GitHub.</p>
       </div>
-      <a class="btn btn-primary" href="https://github.com/jakilrosso" target="_blank" rel="noopener">Contattami su GitHub</a>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-primary" href="download/prenotazioni-laboratori-scuole.zip" download>Scarica il pacchetto</a>
+        <a class="btn btn-ghost" style="margin-left:0" href="https://github.com/jakilrosso" target="_blank" rel="noopener">Contattami su GitHub</a>
+      </div>
     </div>
   </div>
 </section>

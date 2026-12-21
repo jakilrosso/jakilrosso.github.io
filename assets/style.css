@@ -141,7 +141,11 @@ figcaption { color: var(--muted); font-size: 15px; margin-top: 10px; }
 .site-footer img { height: 31px; width: auto; }
 .site-footer p { margin: 0; max-width: 60em; }
 
+.features.two-col { grid-template-columns: repeat(2, 1fr); }
+.cta .btn-ghost { color: #fff; }
+
 @media (max-width: 860px) {
+  .features.two-col { grid-template-columns: 1fr; }
   .hero .wrap, .two { grid-template-columns: 1fr; }
   .features, .roles { grid-template-columns: 1fr; }
   .reqs { grid-template-columns: 1fr; }
