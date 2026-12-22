@@ -120,3 +120,10 @@ figure img { border-radius: 3px; box-shadow: 6px 6px 0 rgba(0,0,0,.85); border: 
   .wall-art { padding-left: 0; margin-top: 12px; }
   .stencil-kid { display: none; }
 }
+
+/* Più app nella home, e niente scorrimento laterale sul telefono */
+.apps { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.shots { grid-template-columns: minmax(0, 1fr); }
+.cta > div { min-width: 0; max-width: 100%; }
+.cta a, .steps code { overflow-wrap: anywhere; }
+@media (max-width: 860px) { .page-head .btn-ghost, .hero .btn-ghost { margin: 10px 0 0; } }
